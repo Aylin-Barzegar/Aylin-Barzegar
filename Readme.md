@@ -70,17 +70,15 @@ My research interests lie at the intersection of **Artificial Intelligence, Mach
 ### 💜 Research & Publications
 
 
-**🟠 Publications Under Review — 2026**
+**🟠 Publications Under Review**
 
 - **Security and Economic Implications of Adversarial Attacks on Autonomous Vehicles and the Internet of Things.**  
   *Tashkhisi, E., **HosseinpurBarzegar, A.** — 29th International Conference on Information Technology, Computer and Telecommunication, Barcelona, Spain — Under Review (2026).*
 
-**🔵 Accepted Publications — 2026**
+**🔵 Accepted Publications**
 
 - **A Comprehensive Review of Machine Learning Vulnerabilities to Adversarial Attacks and Defensive Strategies.**  
   *HosseinpurBarzegar, A., Tashkhisi, E. — 19th International Conference on Innovative Technologies in Sciences, Engineering and Technology, Vilnius, Lithuania — Accepted (2026).*
-
-**🔵 Accepted Publications — 2024**
 
 - **Early Detection and Defense Against Ransomware Attacks.**  
   *HosseinpurBarzegar, A., Tashkhisi, E. — International Conference on Engineering and Information Technology, London, UK — Accepted (2024).*
