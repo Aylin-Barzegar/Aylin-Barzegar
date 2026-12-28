@@ -69,21 +69,24 @@ My research interests lie at the intersection of **Artificial Intelligence, Mach
 
 ### 💜 Research & Publications
 
-**🟣 Research in Progress**
 
-- **A Proposed Method for Adaptive Leader Selection and Replacement in PBFT Based on Behavioral Trust and Network Conditions.**  
-  *Research in Progress*
+**🟠 Publications Under Review — 2026**
 
-- **Artificial Intelligence Under Threat: An Analysis of Adversarial Attacks.**  
-  *Research in Progress*
+- **Security and Economic Implications of Adversarial Attacks on Autonomous Vehicles and the Internet of Things.**  
+  *Tashkhisi, E., **HosseinpurBarzegar, A.** — 29th International Conference on Information Technology, Computer and Telecommunication, Barcelona, Spain — Under Review (2026).*
+
+**🔵 Accepted Publications — 2026**
+
+- **A Comprehensive Review of Machine Learning Vulnerabilities to Adversarial Attacks and Defensive Strategies.**  
+  *HosseinpurBarzegar, A., Tashkhisi, E. — 19th International Conference on Innovative Technologies in Sciences, Engineering and Technology, Vilnius, Lithuania — Accepted (2026).*
 
 **🔵 Accepted Publications — 2024**
 
 - **Early Detection and Defense Against Ransomware Attacks.**  
-  *International Conference on Engineering and Information Technology, London, UK — Accepted (2024).*
+  *HosseinpurBarzegar, A., Tashkhisi, E. — International Conference on Engineering and Information Technology, London, UK — Accepted (2024).*
 
 - **The Importance of Using User Data in Building Intelligent Recommender Systems for Providing Personalized Services.**  
-  *National Conference on New Technologies in Electrical, Computer, and Mechanical Engineering of Iran — Accepted (2024).*
+  *Zakizadeh, M., **HosseinpurBarzegar, A.** — National Conference on New Technologies in Electrical, Computer, and Mechanical Engineering of Iran — Accepted (2024).*
 
 <br>
 
